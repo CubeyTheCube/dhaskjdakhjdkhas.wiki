@@ -1,1 +1,1 @@
-**[Home](https://github.com/CubeyTheCube/dhaskjdakhjdkhas/wiki)**
+**<div style="font-size:14px">[Home](https://github.com/CubeyTheCube/dhaskjdakhjdkhas/wiki)</div>**
